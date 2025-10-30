@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>2048 Game</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <div class="game-wrapper">
+        <h1>2048</h1>
+        <div class="score-panel">
+            <div class="score-box">
+                <span class="label">Score</span>
+                <span id="score">0</span>
+            </div>
+            <div class="score-box">
+                <span class="label">Best</span>
+                <span id="best-score">0</span>
+            </div>
+            <button id="new-game">New Game</button>
+        </div>
+        <div class="grid" id="grid">
+            <!-- Cells populated by JS -->
+        </div>
+        <div class="instructions">
+            Use arrow keys or swipe on mobile to move the tiles. When two tiles with the same number touch, they merge into one!
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
